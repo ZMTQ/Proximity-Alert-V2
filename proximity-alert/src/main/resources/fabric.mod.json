@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "proximity_alert",
+  "version": "${version}",
+  "name": "Proximity Alert",
+  "description": "Client-side alert when a non-whitelisted player enters your configured radius.",
+  "authors": ["OpenAI for the user"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.saunacraft.proximityalert.ProximityAlertClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
